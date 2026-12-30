@@ -1,8 +1,7 @@
 name: MSBTE Monitor
 
 on:
-  schedule:
-    - cron: '*/30 * * * *' # Har 30 minute mein chalega
+  
   workflow_dispatch:       # Manual test button ke liye
 
 permissions:
